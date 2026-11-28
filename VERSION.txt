@@ -1,0 +1,4 @@
+Nova CRM PWA
+Version: 2.6.4-web.1
+Base native source: NovaCRM Native 2.6.4
+Supabase project: jxzgkitbnlehjggujpsx
